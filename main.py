@@ -68,7 +68,6 @@ SKILLS = [
     "Security Groups, NACL, VPC Peering, Transit Gateway",
     "AWS Operations: CloudWatch, CloudTrail, SNS, ALB, Auto Scaling, EFS",
     "Linux: Users, Groups, Permissions, ACL, SSH, SCP, Cron, LVM, Swap",
-    "Servers: Apache, FTP, NFS, Process and Disk Troubleshooting",
     "Other: Basic Networking, Bash, Python, MySQL, FastAPI, HTML, CSS",
 ]
 
